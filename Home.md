@@ -1,0 +1,1 @@
+Welcome to the Object-Oriented WordPress wiki!
