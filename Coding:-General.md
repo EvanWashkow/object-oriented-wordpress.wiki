@@ -6,10 +6,10 @@
         1. `$site->getActiveTheme()`: Retrieves our in-house `Theme` object instance
             1. Tightly coupled to **our** implementation of a theme
             2. Not flexible or extensible
-            3. Arrogantly assumes everyone will be using our implementation of Themes (which they may not be)
+            3. Arrogantly assumes everyone will be using our implementation of Themes
 
         2. `$site->setActiveTheme()`: Switches site themes
-            1. Violates separation of concerns: a site should only be concerned with retrieving and setting (basic) details about itself, and should not become entangled with issues of theme management.
+            1. Violates separation of concerns. A site should only be concerned with retrieving and setting (basic) details about itself, and should not become entangled with issues of theme management.
 
     3. Good:
         1. `$site->getActiveThemeID()`: Retrieves unique identifier for the currently-active theme
