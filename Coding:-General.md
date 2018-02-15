@@ -34,7 +34,7 @@
             3. Array: retrieves all matching values
 
         3. `::Add()`
-            1. One parameter: adds item and returns identifier for it
+            1. One parameter: adds item and returns object instance for it
 
         4. `::Remove()`: not permanent
             1. One parameter: removes item
