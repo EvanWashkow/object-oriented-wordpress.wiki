@@ -40,7 +40,7 @@
             1. One parameter: deletes item
             2. Array: deletes multiple items
 
-        5. ~~`::Activate()`~~: reverses `deactivate()`
+        5. ~~`::Activate()`~~: reverses `Deactivate()`
             1. Use the appropriate routine in the model
 
         6. ~~`::Deactivate()`~~: similar to `Delete()` but not permanent
