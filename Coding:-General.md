@@ -36,13 +36,15 @@
         3. `::Add()`
             1. One parameter: adds item and returns object instance for it
 
-        4. `::Remove()`: not permanent
-            1. One parameter: removes item
-            2. Array: removes multiple items
-
-        4. `::Delete()`: permanent
+        4. `::Delete()`
             1. One parameter: deletes item
             2. Array: deletes multiple items
 
-        5. ~~`::Update()`~~
+        5. ~~`::Activate()`~~: reverses `deactivate()`
+            1. Use the appropriate routine in the model
+
+        6. ~~`::Deactivate()`~~: similar to `Delete()` but not permanent
+            1. Use the appropriate routine in the model
+
+        7. ~~`::Update()`~~
             1. Use the appropriate routine in the model
