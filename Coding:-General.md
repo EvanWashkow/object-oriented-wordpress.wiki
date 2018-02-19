@@ -5,7 +5,7 @@
     1. Scenerio: A Site instance has multiple different attributes such as its title, description, url, and others. One of these items is the currently active theme, and it is here we have a conundrum. There really should be a "Themes" manager where a user can Enable / Disable, Activate / Deactivate different themes across the network and different sites. Following the guideline, we want to create the smallest possible interface between the two.
 
     2. **Ask yourself**: Which feature is being added to the other?
-         1. In the above example, themes are added to sites, therefore, sites should never reference themes. Rather, themes should depend on sites and perform whatever site actions is necessary to activate / deactivate different themes.
+         1. In the above example, themes are added to sites, therefore, sites should never reference themes. Rather, themes should seen as an extension sites and should perform whatever site actions is necessary to activate / deactivate different themes.
 
 
 3. Use parallel ABI interfaces
