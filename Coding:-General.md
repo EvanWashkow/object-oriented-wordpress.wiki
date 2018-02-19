@@ -1,22 +1,11 @@
 1. Do not use mapped arrays. Use objects instead.
 
-2. Whenever two distinct features intersect, they should use the smallest interface possible.
+2. Whenever two distinct features intersect, do so in the smallest interface possible.
 
-    1. Scenerio: A Site instance has multiple different attributes such as its title, description, url, and others. One of these items is the currently active theme, and it is here we have a conundrum. There really should be a "Themes" manager where a user can Enable / Disable, Activate / Deactivate different themes across the network and different sites. Following the guideline, we want to create the smallest possible interface between the two, and treat the information similar to a database linking table.
+    1. Scenerio: A Site instance has multiple different attributes such as its title, description, url, and others. One of these items is the currently active theme, and it is here we have a conundrum. There really should be a "Themes" manager where a user can Enable / Disable, Activate / Deactivate different themes across the network and different sites. Following the guideline, we want to create the smallest possible interface between the two.
 
-    2. Bad:
-        1. `$site->getActiveTheme()`: Retrieves our in-house `Theme` object instance
-            1. Tightly coupled to **our** implementation of a theme
-            2. Not flexible or extensible
-            3. Arrogantly assumes everyone will be using our implementation of Themes
-
-        2. `$site->setActiveTheme()`: Switches site themes
-            1. Violates separation of concerns. A site should only be concerned with retrieving and setting (basic) details about itself, and should not become entangled with issues of theme management.
-
-    3. Good:
-        1. `$site->getActiveThemeID()`: Retrieves unique identifier for the currently-active theme
-            1. User can use the theme ID _however_ they want to
-            2. Easily passed to the Theme manager for additional operations
+    2. **Ask yourself**: Which feature is being added to the other?
+         1. In the above example, themes are added to sites, therefore, sites should never reference themes. Rather, themes should depend on sites and perform whatever site actions is necessary to activate / deactivate different themes.
 
 
 3. Use parallel ABI interfaces
