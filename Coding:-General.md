@@ -1,6 +1,8 @@
-1. Do not use mapped arrays. Use objects instead.
+1. Follow the guidelines from [php-libraries](https://github.com/EvanWashkow/php-libraries/wiki)
 
-2. Whenever two distinct features intersect, do so in the smallest interface possible.
+2. Do not use mapped arrays. Use objects instead.
+
+3. Whenever two distinct features intersect, do so in the smallest interface possible.
 
     1. Scenerio: A Site instance has multiple different attributes such as its title, description, url, and others. One of these items is the currently active theme, and it is here we have a conundrum. There really should be a "Themes" manager where a user can Enable / Disable, Activate / Deactivate different themes across the network and different sites. Following the guideline, we want to create the smallest possible interface between the two.
 
@@ -8,7 +10,7 @@
          1. In the above example, themes are added to sites, therefore, sites should never reference themes. Rather, themes should seen as an extension to sites and should perform whatever site actions is necessary to activate / deactivate different themes.
 
 
-3. Use parallel ABI interfaces
+4. Use parallel ABI interfaces
 
     1. Never use singletons
         1. Singletons are always an excuse from using other, stronger and clearer structures
